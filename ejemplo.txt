@@ -1,0 +1,6 @@
+Mercado;Plaza;4
+Plaza;Colegio;3
+Mercado;Parque;5
+Parque;Colegio;6
+Mercado;Colegio;20
+Colegio;Plaza;4
